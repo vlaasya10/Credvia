@@ -1,0 +1,12 @@
+{
+  "id": "run-queued-2",
+  "feature": "founder_idea_feedback",
+  "subjectType": "startup_idea",
+  "subjectId": "11111111-1111-1111-1111-111111111111",
+  "status": "queued",
+  "timestamp": "2026-04-15T06:37:24.538Z",
+  "reused": false,
+  "decisionReason": "created_new",
+  "forceNewRun": false,
+  "runClaimability": null
+}
